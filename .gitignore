@@ -1,0 +1,24 @@
+# Python
+*.pyc
+__pycache__/
+
+# Virtual environment
+venv/
+.env
+newvenv/
+
+# IDE
+.vscode/
+.idea/
+
+# Model and data files (large or sensitive)
+*.csv
+*.xlsx
+*.json
+*.h5
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+*.sav
